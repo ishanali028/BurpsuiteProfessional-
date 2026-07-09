@@ -1,4 +1,3 @@
-![Burp Suite](https://portswigger.net/burp/images/logos/burp-suite-logo.svg)
 
 # <h1 align="center">Burp Suite - Web Application Security Testing Guide</h1>
 
