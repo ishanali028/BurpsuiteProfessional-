@@ -1,287 +1,177 @@
-<div align="center">
+![Burp Suite](https://portswigger.net/burp/images/logos/burp-suite-logo.svg)
 
-# 🛡️ Penetration Testing Toolkit
-
-### A Complete Collection of Penetration Testing Guides, Tools & Methodologies
+# <h1 align="center">Burp Suite - Web Application Security Testing Guide</h1>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Penetration%20Testing-Cybersecurity-red?style=for-the-badge">
-<img src="https://img.shields.io/badge/Platform-Kali%20Linux-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
-<img src="https://img.shields.io/github/stars/yourusername/Penetration-Testing?style=for-the-badge">
-<img src="https://img.shields.io/github/forks/yourusername/Penetration-Testing?style=for-the-badge">
-<img src="https://img.shields.io/github/license/yourusername/Penetration-Testing?style=for-the-badge">
+Burp Suite is a comprehensive platform developed by PortSwigger for performing web application security testing. It provides a complete set of tools for discovering, analyzing, and reporting security vulnerabilities in web applications.
 </p>
 
-<img src="Images/banner.png" width="100%">
+<h1 align="center">
 
-> **Learn • Practice • Secure • Repeat**
+[Official Website](https://portswigger.net/burp) •
+[Documentation](https://portswigger.net/burp/documentation) •
+[Download](https://portswigger.net/burp/releases)
 
-</div>
+</h1>
 
----
+<br>
 
-# 📖 About
+# <h1 align="center">Features</h1>
 
-This repository contains practical penetration testing guides, Linux commands, reconnaissance techniques, web application security testing, wireless security, privilege escalation, reporting, and cybersecurity resources.
-
-It is designed for:
-
-- 🎓 Students
-- 🛡️ Cybersecurity Enthusiasts
-- 👨‍💻 Penetration Testers
-- 🔍 Security Researchers
-- 🏢 Security Professionals
-
----
-
-# 📑 Table of Contents
-
-- Introduction
-- Repository Structure
-- Penetration Testing Lifecycle
-- Tools
-- Installation
-- Usage
-- Screenshots
-- Learning Path
-- Resources
-- Disclaimer
-- License
+- Proxy Interception
+- HTTP & HTTPS Traffic Analysis
+- Repeater
+- Intruder *(Professional Edition)*
+- Decoder
+- Comparer
+- Sequencer
+- Collaborator *(Professional Edition)*
+- WebSocket Support
+- REST API Testing
+- Site Mapping
+- Automated Scanning *(Professional Edition)*
 
 ---
 
-# 📂 Repository Structure
+# <h1 align="center">Requirements</h1>
 
-```
-Penetration-Testing/
-│
-├── Information-Gathering/
-├── Network-Scanning/
-├── Enumeration/
-├── Vulnerability-Assessment/
-├── Web-Application/
-├── Wireless/
-├── Password-Attacks/
-├── Privilege-Escalation/
-├── Post-Exploitation/
-├── Reporting/
-├── Cheatsheets/
-├── Images/
-├── Tools/
-├── README.md
-└── LICENSE
-```
+- Java 17 or later
+- Windows / Linux / macOS
+- 4 GB RAM (Recommended)
+- Modern Web Browser
 
 ---
 
-# 🎯 Penetration Testing Lifecycle
+# <h1 align="center">Linux Installation</h1>
 
-```text
-Planning
-    │
-    ▼
-Reconnaissance
-    │
-    ▼
-Scanning
-    │
-    ▼
-Enumeration
-    │
-    ▼
-Vulnerability Assessment
-    │
-    ▼
-Exploitation (Authorized)
-    │
-    ▼
-Privilege Escalation
-    │
-    ▼
-Post Exploitation
-    │
-    ▼
-Reporting
-```
-
----
-
-# ⚙️ Tools Included
-
-## 🌐 Network
-
-- Nmap
-- Bettercap
-- Wireshark
-- Tcpdump
-- Netdiscover
-- Masscan
-
----
-
-## 🌍 Web Application
-
-- Burp Suite
-- OWASP ZAP
-- SQLMap
-- Nikto
-- Dirsearch
-- Gobuster
-- FFUF
-- WhatWeb
-
----
-
-## 📡 Wireless
-
-- Aircrack-ng
-- Bettercap
-- Kismet
-- Reaver
-- Wifite
-
----
-
-## 🔐 Password Security
-
-- Hydra
-- Hashcat
-- John the Ripper
-- Medusa
-
----
-
-## 🔍 OSINT
-
-- Amass
-- theHarvester
-- Subfinder
-- Assetfinder
-- Whois
-- DNSRecon
-
----
-
-## 💣 Exploitation
-
-- Metasploit Framework
-- Searchsploit
-
----
-
-# 🚀 Installation
+### Download Burp Suite
 
 ```bash
-git clone https://github.com/yourusername/Penetration-Testing.git
+wget https://portswigger.net/burp/releases/download?product=community&type=Linux
+```
 
-cd Penetration-Testing
+### Make Installer Executable
+
+```bash
+chmod +x burpsuite_community_linux_v*.sh
+```
+
+### Install
+
+```bash
+./burpsuite_community_linux_v*.sh
+```
+
+### Launch
+
+```bash
+burpsuite
 ```
 
 ---
 
-# 📸 Screenshots
+# <h1 align="center">Windows Installation</h1>
 
-## Dashboard
-
-<img src="Images/dashboard.png">
-
----
-
-## Bettercap
-
-<img src="Images/bettercap.png">
+- Download Burp Suite from the official website.
+- Run the installer.
+- Follow the installation wizard.
+- Launch Burp Suite from the Start Menu.
 
 ---
 
-## Burp Suite
+# <h1 align="center">Project Structure</h1>
 
-<img src="Images/burpsuite.png">
-
----
-
-## Nmap
-
-<img src="Images/nmap.png">
-
----
-
-# 📚 Learning Roadmap
-
-- Linux Basics
-- Networking Fundamentals
-- Information Gathering
-- Port Scanning
-- Enumeration
-- Web Security
-- Wireless Security
-- Password Auditing
-- Exploitation Concepts
-- Privilege Escalation
-- Reporting
+```text
+Burp Suite
+│
+├── Dashboard
+├── Proxy
+├── Target
+├── Repeater
+├── Intruder
+├── Decoder
+├── Comparer
+├── Logger
+├── Extensions
+└── Settings
+```
 
 ---
 
-# 📖 References
+# <h1 align="center">Typical Workflow</h1>
 
-- OWASP Web Security Testing Guide
-- PTES
-- NIST Cybersecurity Framework
-- MITRE ATT&CK
-- CIS Controls
+```text
+Start Burp Suite
+        │
+        ▼
+Configure Browser Proxy
+        │
+        ▼
+Intercept Requests
+        │
+        ▼
+Analyze Traffic
+        │
+        ▼
+Test Endpoints
+        │
+        ▼
+Identify Vulnerabilities
+        │
+        ▼
+Generate Report
+```
+
+---
+
+# <h1 align="center">Common Modules</h1>
+
+### Proxy
+
+Intercept and modify HTTP/HTTPS requests.
+
+### Repeater
+
+Manually resend and modify requests.
+
+### Intruder *(Professional)*
+
+Automate customized request testing.
+
+### Decoder
+
+Encode and decode data.
+
+### Comparer
+
+Compare request and response differences.
+
+### Extensions
+
+Extend Burp functionality using BApps and custom extensions.
+
+---
+
+# <h1 align="center">Learning Resources</h1>
+
+- PortSwigger Web Security Academy
+- OWASP Top 10
+- Burp Suite Documentation
+- PortSwigger Blog
+
+---
+
+# <h1 align="center">Disclaimer</h1>
+
+Use Burp Suite only on systems and applications that you own or have explicit permission to test. Unauthorized security testing may violate laws and organizational policies.
 
 ---
 
 <details>
-<summary><b>⚠️ Disclaimer</b></summary>
+<summary>Credits</summary>
 
-This repository is provided **solely for educational purposes, laboratory exercises, Capture the Flag (CTF) challenges, and authorized security assessments**.
-
-Only test systems and networks that you own or have explicit permission to assess. The author is not responsible for misuse of the information contained in this repository.
+- PortSwigger
+- OWASP
+- Web Security Academy
 
 </details>
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome.
-
-```bash
-Fork 🍴
-
-Clone 📥
-
-Create Branch 🌿
-
-Commit Changes 💻
-
-Push 🚀
-
-Open Pull Request 🔥
-```
-
----
-
-# 👨‍💻 Author
-
-## Ishan Ali
-
-**B.Tech – Computer Science Engineering (Cyber Security & Forensics)**
-
-CT University, Punjab
-
-### Connect
-
-- GitHub: https://github.com/ishanali028
-- LinkedIn: https://linkedin.com/in/your-profile
-
----
-
-<div align="center">
-
-## ⭐ If this repository helped you, consider giving it a Star!
-
-Made with ❤️ by **Ishan Ali**
-
-</div>  
